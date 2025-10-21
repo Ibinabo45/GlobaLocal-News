@@ -1,0 +1,524 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+   width: 100%;
+   height: 40px;
+   box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.3);
+   display: flex;
+   justify-content: space-between; 
+   padding: 14px;
+   place-items: center; 
+  position: fixed;   /* makes it stay in place */
+  top: 0;            /* sticks it to the top */
+  left: 0;           /* aligns it to the left */
+  width: 100%;       
+  z-index: 1000;
+  background-color: white;     /* ensures it stays above other elements */
+}
+
+body{
+    padding-top: 70px;
+    padding-bottom: 16px;
+    margin: 0;
+}
+ 
+
+
+.global{
+    display: flex;
+    gap: 5px;
+}
+
+.global h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 22px;
+    color:blue;
+}
+
+.search-bar{
+    width: 550px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 50px;
+    padding: 10px;
+    height: 15px;
+}
+
+
+input{
+    color: blue;
+    outline: none;
+}
+.right-nav{
+    display: flex;
+    gap: 17px;
+    padding-right: 14px;
+}
+.nav-icons{
+    color: rgba(0, 0, 0, 0.5);
+    font-size: 19px;
+    margin-top: 12px;
+    display: flex;
+    gap: 15px;
+}
+
+.circ{
+    width: 35px;
+    height: 35px;
+    margin-top: -7px;
+    background-color: blue;
+    border-radius: 50%;
+}
+
+.circ p{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 8px;
+    margin-top: 7px;
+    font-weight: bolder;
+}
+
+.john{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+    padding-right:  15px;
+}
+
+.bell{
+    position: relative;
+}
+
+.circ1{
+    width: 15px;
+    height: 15px;
+    margin-top: -7px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: -1px;
+    font-size: 13px;
+}
+
+.bell3{
+    margin-left: 5px;
+    color: white;
+}
+
+.envelope{
+    position: relative;
+}
+
+.circ2{
+    width: 15px;
+    height: 15px;
+    margin-top: -7px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: -1px;
+    left: 3px;
+    font-size: 10px;
+}
+
+.envelope4{
+    margin-left: 4px;
+    margin-top: 3px;
+    color: white;
+}
+
+.nav-icons a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.nav-icons a:hover{
+    color: blue;
+}
+
+
+.side{
+   width: 16%;
+   height: 510px;
+   border-radius: 10px;
+   background-color: rgba(0,0,0,0.04);
+   padding: 15px 35px;
+   margin-top:15px;
+   margin-left: 15px;
+  position: fixed;       /* makes it stay in place */
+  top: 70px;             /* start just below your navbar (match navbar height) */
+  left: 0;               /* stick to the left side */  
+  z-index: 999;          /* keep it above other content */
+}
+
+
+
+.unordered li{
+    margin-bottom: 10px;
+    
+}
+
+.unordered{
+    list-style-type: none;
+}
+
+.unordered a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    padding-right: 25px;
+    padding-left: 15px;
+    margin-bottom: -80px;
+    display: inline-block;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+
+}
+
+.unordered a:hover{
+    background-color: rgba(3, 3, 246, 0.722);
+    padding-left: 15px;
+    width: 200px;
+    padding-right: 28px;
+    border-radius: 10px;
+    color: white;
+    width: 170px;
+}
+
+.active{
+    background-color: blue;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    color: white;
+}
+
+.active a{
+    color: white;
+}
+
+
+
+.side h1{
+    font-size: 20px;
+    text-align: center;
+margin-top: 30px;
+margin-left: -14px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+
+.break{
+    border: 1px solid rgba(0, 0, 0, 0.123);
+    width: 230px;
+    margin-top: 7px;
+    margin-left: -10px;
+    margin-bottom: 20px;
+}
+
+.ordered li{
+    color: blue;
+    margin-top: 10px;
+    margin-left: 15px;
+    
+} 
+
+.ordered a{
+    text-decoration: none;
+    color: black;
+    margin-left:7px; 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 17px;
+}
+
+.ordered a:hover{
+    color: blue;
+    
+}
+
+.side i{
+    margin-right: 15px;
+}
+
+.body{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.middle{
+    display: flex;
+    width: 55%;
+    gap: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    flex-direction: column;
+}
+
+.top{
+    background-color: white;
+    display: block;
+    padding: 30px 15px;
+    border-radius: 10px;
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.3);
+    
+}
+
+.jd{
+    position: absolute;
+
+}
+
+.top input{
+    width: 99%;
+    height: 23px;
+    margin-top: -10px;
+    border-radius: 50px;
+    padding: 10px;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.topsearch{
+    display: flex;
+    gap: 12px;
+    
+}
+
+
+.hor-rule{
+    border: 1px solid rgba(0, 0, 0, 0.123);
+    outline: none;
+}
+
+.mid-icons{
+    justify-content: center;
+    margin-top: 30px;
+    font-size: 17px;
+    display: flex;
+    gap: 100px;
+}
+.photos{
+    display: flex;
+    gap: 8px;
+    color: rgba(0, 0, 0, 0.5);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.mid-bottom{
+    background-color: white;
+    height:510px;
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding:28px 15px;
+}
+
+
+.circ4{
+    width: 45px;
+    height: 45px;
+    display: flex;
+    margin-top: -7px;
+    background-color: red;
+    border-radius: 50%;
+    gap: 12px;
+}
+.nyt{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    padding-left: 5px;
+    padding-top: 12px;
+    font-weight: bolder;
+}
+
+.newYork{
+    display: flex;
+    gap: 12px;
+}
+
+
+.time{
+    display: flex;
+    gap: 7px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgba(0, 0, 0, 0.6);
+    margin-left: 59px;
+    margin-top: -22px;
+}
+
+.dot{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    margin-top: 8px;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.climate{
+    width: 100%;
+    height: 300px;
+    border-radius: 7px;
+    margin-top: 8px;
+    margin-right: -10px;
+    background-color: rgb(9, 9, 87);
+    font-size: 55px;
+    font-family:  Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+align-content: center;
+text-align: center;
+}
+
+.right{
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    width: 22%;
+    margin-right: 12px;
+    margin-top: 15px;
+    border-radius: 10px;
+
+}
+
+.right-top{
+    height: 200px;
+    border-radius: 10px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.3);
+}
+
+.weather{
+    display: flex;
+    justify-content: space-between;
+}
+
+.weather i{
+    margin-top: 7px;
+}
+
+.sun{
+     text-align: center;
+}
+
+.sun i{
+    color: rgb(233, 252, 68);
+    font-size: 37px;
+    margin-top: 20px;
+    margin-bottom: 7px;
+}
+
+.right-mid{
+    background-color: white;
+    height: 225px;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.3);
+}
+
+.right-bottom{
+    background-color: white;
+    height: 245px;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.3);
+}
+
+.react{
+    display: flex;
+    gap: 5px;
+    margin-top: -15px;
+    color: rgba(0, 0, 0, 0.5);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.main-content{
+    margin-left: 22.5%;
+    display: flex;
+}
+
+.marketUpdates{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+
+}
+
+.arrow{
+    display: flex;
+    gap: 7px;
+}
+
+.arrow p{
+    margin-top: -2px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.localEvents{
+    display: flex;
+    margin-top: 15px;
+    gap: 12px;
+
+}
+
+.box{
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: blue;
+}
+
+
+.farmMarket{
+    display: flex;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+
+.times{
+    display: flex;
+    gap: 7px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgba(0, 0, 0, 0.6);
+    margin-top: -20px;
+}
+
+.dot{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    margin-top: 8px;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.farm{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.community{
+    width: 100%;
+    height: 300px;
+    border-radius: 7px;
+    margin-top: 8px;
+    margin-right: -10px;
+    background-color: blue;
+    font-size: 55px;
+    font-family:  Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+align-content: center;
+text-align: center;
+}
+
+
+.react2{
+    display: flex;
+    justify-content: space-between;
+}
